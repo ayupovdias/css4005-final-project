@@ -27,14 +27,14 @@ locals {
   }
 
   common_files = merge(
-    { for path, name in local.common_scripts : path => { content = file("${path.module}/files/${name}"), mode = "0755" } },
+    { for dest, name in local.common_scripts : dest => { content = file("${path.module}/files/${name}"), mode = "0755" } },
     { "/opt/platform/cwagent.json" = { content = file("${path.module}/files/cwagent.json"), mode = "0644" } },
   )
 
   server_files = merge(
     local.common_files,
-    { for path, name in local.server_scripts : path => { content = file("${path.module}/files/${name}"), mode = "0755" } },
-    { for path, name in local.server_configs : path => { content = file("${path.module}/${name}"), mode = "0644" } },
+    { for dest, name in local.server_scripts : dest => { content = file("${path.module}/files/${name}"), mode = "0755" } },
+    { for dest, name in local.server_configs : dest => { content = file("${path.module}/${name}"), mode = "0644" } },
   )
 
   common_env = {

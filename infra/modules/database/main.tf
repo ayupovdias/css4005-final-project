@@ -29,8 +29,8 @@ locals {
   }
 
   files = merge(
-    { for path, name in local.scripts : path => { content = file("${path.module}/files/${name}"), mode = "0755" } },
-    { for path, name in local.configs : path => { content = file("${path.module}/${name}"), mode = "0644" } },
+    { for dest, name in local.scripts : dest => { content = file("${path.module}/files/${name}"), mode = "0755" } },
+    { for dest, name in local.configs : dest => { content = file("${path.module}/${name}"), mode = "0644" } },
   )
 
   common_env = {
