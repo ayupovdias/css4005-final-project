@@ -34,7 +34,7 @@ data "aws_iam_policy_document" "trust" {
     condition {
       test     = "StringLike"
       variable = "${local.provider_url}:sub"
-      values   = ["repo:${var.github_repository}:ref:refs/heads/${var.deploy_branch}"]
+      values   = compact(["repo:${var.github_repository}:ref:refs/heads/${var.deploy_branch}", var.github_repository_immutable == "" ? "" : "repo:${var.github_repository_immutable}:ref:refs/heads/${var.deploy_branch}"])
     }
   }
 }

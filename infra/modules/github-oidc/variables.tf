@@ -18,6 +18,12 @@ variable "github_repository" {
   type        = string
 }
 
+variable "github_repository_immutable" {
+  description = "Immutable OIDC subject of the repository (owner@id/name@id), empty if GitHub sends the classic subject"
+  type        = string
+  default     = ""
+}
+
 variable "deploy_branch" {
   description = "Only workflows on this branch can assume the role"
   type        = string

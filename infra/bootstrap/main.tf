@@ -16,12 +16,13 @@ module "registry" {
 }
 
 module "github_oidc" {
-  source             = "../modules/github-oidc"
-  prefix             = var.prefix
-  region             = var.region
-  account_id         = local.account_id
-  github_repository  = var.github_repository
-  create_provider    = var.create_github_oidc_provider
-  ecr_repository_arn = module.registry.repository_arn
-  data_bucket_name   = "${var.prefix}-data-${local.account_id}"
+  source                      = "../modules/github-oidc"
+  prefix                      = var.prefix
+  region                      = var.region
+  account_id                  = local.account_id
+  github_repository           = var.github_repository
+  github_repository_immutable = var.github_repository_immutable
+  create_provider             = var.create_github_oidc_provider
+  ecr_repository_arn          = module.registry.repository_arn
+  data_bucket_name            = "${var.prefix}-data-${local.account_id}"
 }

@@ -33,6 +33,12 @@ variable "github_repository" {
   }
 }
 
+variable "github_repository_immutable" {
+  description = "Immutable OIDC subject of the repository (owner@id/name@id) when GitHub uses immutable subjects"
+  type        = string
+  default     = ""
+}
+
 variable "create_github_oidc_provider" {
   description = "Set to false if the AWS account already has the GitHub OIDC provider"
   type        = bool
