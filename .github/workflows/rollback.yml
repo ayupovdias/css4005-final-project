@@ -1,0 +1,37 @@
+name: rollback
+
+on:
+  workflow_dispatch:
+    inputs:
+      image_tag:
+        description: Git SHA to roll back to. Leave empty to go back to the previous ReplicaSet image.
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+  id-token: write
+
+env:
+  AWS_REGION: us-east-1
+  PREFIX: ci-dias-ayupov-0097
+
+jobs:
+  rollback:
+    name: roll back the app
+    runs-on: ubuntu-latest
+    concurrency:
+      group: deploy-refs/heads/main
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v6
+      - name: Configure AWS through GitHub OIDC
+        uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+          role-session-name: rollback-${{ github.run_id }}
+      - name: Roll back through SSM Run Command
+        env:
+          TARGET: ${{ inputs.image_tag }}
+        run: scripts/ci-deploy.sh rollback "${TARGET:-previous}"

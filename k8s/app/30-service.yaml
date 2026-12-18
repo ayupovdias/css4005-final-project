@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: thesis-topics
+  namespace: thesis
+  labels:
+    app.kubernetes.io/name: thesis-topics
+spec:
+  type: ClusterIP
+  selector:
+    app.kubernetes.io/name: thesis-topics
+  ports:
+    - name: http
+      port: 80
+      targetPort: http

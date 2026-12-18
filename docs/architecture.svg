@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker></defs>
+<rect width="1600" height="1040" fill="#ffffff"/>
+<rect x="790" y="18" width="220" height="54" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="900.0" y="39.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">Users</text>
+<text x="900.0" y="57.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#111" text-anchor="middle">browser, k6 load test</text>
+<rect x="1170" y="18" width="360" height="54" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="1350.0" y="39.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">GitHub Actions</text>
+<text x="1350.0" y="57.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#111" text-anchor="middle">lint, tests, scans, build; OIDC role, no keys</text>
+<rect x="20" y="98" width="1560" height="924" rx="10" fill="#ffffff" stroke="#111" stroke-width="2"/>
+<text x="40" y="126" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="start">AWS eu-central-1 (Frankfurt)  ·  prefix ci-dias-ayupov-0097  ·  everything in Terraform modules</text>
+<rect x="45" y="142" width="1015" height="860" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6" stroke-dasharray="8 6"/>
+<text x="65" y="168" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#111" text-anchor="start">VPC 10.234.0.0/16</text>
+<rect x="70" y="184" width="475" height="692" rx="10" fill="#ffffff" stroke="#666" stroke-width="1.2"/>
+<text x="90" y="208" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">eu-central-1a</text>
+<rect x="570" y="184" width="465" height="692" rx="10" fill="#ffffff" stroke="#666" stroke-width="1.2"/>
+<text x="590" y="208" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="start">eu-central-1b</text>
+<rect x="90" y="224" width="435" height="150" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.2"/>
+<text x="104" y="246" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111" text-anchor="start">public 10.234.0.0/24</text>
+<rect x="590" y="224" width="425" height="150" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.2"/>
+<text x="604" y="246" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111" text-anchor="start">public 10.234.1.0/24</text>
+<rect x="180" y="258" width="740" height="50" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="550.0" y="278.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">Application Load Balancer (2 zones)</text>
+<text x="550.0" y="295.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="middle">HTTPS 443, TLS 1.2/1.3 · HTTP 80 redirects · health check /readyz</text>
+<rect x="104" y="318" width="220" height="46" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="214.0" y="336.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111" text-anchor="middle">NAT instance</text>
+<text x="214.0" y="352.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#111" text-anchor="middle">t3.nano, egress for private tiers</text>
+<rect x="90" y="418" width="435" height="236" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.2"/>
+<text x="104" y="440" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111" text-anchor="start">app 10.234.10.0/24 (private)</text>
+<rect x="590" y="418" width="425" height="236" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.2"/>
+<text x="604" y="440" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111" text-anchor="start">app 10.234.11.0/24 (private)</text>
+<rect x="104" y="452" width="405" height="46" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="306.5" y="470.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">k3s agent (ASG)</text>
+<text x="306.5" y="487.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="middle">Traefik, app pods, Fluent Bit, Prometheus</text>
+<rect x="104" y="510" width="405" height="50" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="306.5" y="530.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">k3s server 10.234.10.10</text>
+<text x="306.5" y="547.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="middle">control plane, tainted, secrets sync, deploy</text>
+<rect x="604" y="452" width="397" height="46" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="802.5" y="470.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">k3s agent (ASG)</text>
+<text x="802.5" y="487.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="middle">Traefik, app pods, Fluent Bit, Grafana</text>
+<rect x="180" y="588" width="740" height="50" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="550.0" y="608.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">Pods spread across zones</text>
+<text x="550.0" y="625.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="middle">HPA 2–6 pods at CPU 70%  ·  ASG 2–4 agents, target CPU 60%  ·  PDB min 1</text>
+<rect x="90" y="702" width="435" height="160" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.2"/>
+<text x="104" y="724" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111" text-anchor="start">db 10.234.20.0/24 (private, NACL)</text>
+<rect x="590" y="702" width="425" height="160" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.2"/>
+<text x="604" y="724" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111" text-anchor="start">db 10.234.21.0/24 (private, NACL)</text>
+<rect x="104" y="736" width="405" height="50" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="306.5" y="756.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">MySQL 8.0 primary 10.234.20.10</text>
+<text x="306.5" y="773.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="middle">validate_password 14 chars · roles admin, app_rw, app_ro</text>
+<rect x="104" y="796" width="405" height="50" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="306.5" y="816.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">EBS gp3 data disk (separate)</text>
+<text x="306.5" y="833.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="middle">DLM snapshots every 2 h · mysqldump hourly to S3</text>
+<rect x="604" y="736" width="397" height="50" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="802.5" y="756.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">MySQL 8.0 replica 10.234.21.10</text>
+<text x="802.5" y="773.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="middle">read only, promoted by the failover drill</text>
+<rect x="604" y="796" width="397" height="50" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="802.5" y="816.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">EBS gp3 data disk (separate)</text>
+<text x="802.5" y="833.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="middle">DLM snapshots every 2 h</text>
+<text x="65" y="912" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#111" text-anchor="start">Security groups: internet → ALB 80/443 → k3s nodes 80 → MySQL 3306 (SG references, no 0.0.0.0/0 inbound to VMs)</text>
+<text x="65" y="940" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#111" text-anchor="start">Network ACL on db subnets: 3306 only from app and db tiers  ·  no SSH: SSM Session Manager  ·  IMDSv2  ·  encrypted disks</text>
+<text x="65" y="968" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#111" text-anchor="start">Route tables: public → internet gateway  ·  app and db → NAT instance  ·  S3 gateway endpoint (free)</text>
+<line x1="900" y1="72" x2="900" y2="256" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="910" y="200" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="start">HTTPS 443</text>
+<line x1="420" y1="310" x2="420" y2="450" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="430" y="400" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="start">HTTP 80</text>
+<line x1="800" y1="310" x2="800" y2="450" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="810" y="400" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="start">HTTP 80</text>
+<line x1="330" y1="640" x2="330" y2="734" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="340" y="688" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="start">MySQL 3306 (app_rw)</text>
+<line x1="511" y1="760" x2="602" y2="760" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="518" y="752" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#111" text-anchor="start">GTID</text>
+<text x="518" y="780" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#111" text-anchor="start">TLS</text>
+<rect x="1100" y="150" width="450" height="54" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="1325.0" y="171.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111" text-anchor="middle">Amazon ECR</text>
+<text x="1325.0" y="188.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="middle">image tag = git SHA, immutable, scan on push</text>
+<rect x="1100" y="218" width="450" height="71" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="1325.0" y="239.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111" text-anchor="middle">S3 bucket (versioned, encrypted, private)</text>
+<text x="1325.0" y="256.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="middle">attachments → presigned URLs (300 s)</text>
+<text x="1325.0" y="273.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="middle">backups 30 d · manifests · ALB logs</text>
+<rect x="1100" y="303" width="450" height="54" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="1325.0" y="324.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111" text-anchor="middle">Secrets Manager</text>
+<text x="1325.0" y="341.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="middle">DB users, SECRET_KEY, k3s token, Grafana</text>
+<rect x="1100" y="371" width="450" height="54" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="1325.0" y="392.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111" text-anchor="middle">Systems Manager</text>
+<text x="1325.0" y="409.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="middle">Session Manager, Run Command deploy, parameters</text>
+<rect x="1100" y="439" width="450" height="71" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="1325.0" y="460.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111" text-anchor="middle">CloudWatch</text>
+<text x="1325.0" y="477.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="middle">logs: Fluent Bit + agent · dashboard</text>
+<text x="1325.0" y="494.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="middle">10 alarms (CPU 80%, 5xx 10/min) → SNS email</text>
+<rect x="1100" y="524" width="450" height="54" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="1325.0" y="545.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111" text-anchor="middle">Data Lifecycle Manager</text>
+<text x="1325.0" y="562.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="middle">data disk snapshots, keep 30 days</text>
+<rect x="1100" y="592" width="450" height="54" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="1325.0" y="613.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111" text-anchor="middle">AWS Budgets</text>
+<text x="1325.0" y="630.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="middle">monthly cap 40 USD, email at 50/80/100%</text>
+<rect x="1100" y="660" width="450" height="54" rx="10" fill="#ffffff" stroke="#111" stroke-width="1.6"/>
+<text x="1325.0" y="681.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111" text-anchor="middle">IAM</text>
+<text x="1325.0" y="698.0" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="middle">one role per VM type · GitHub OIDC CI role</text>
+<line x1="1063" y1="470" x2="1094" y2="470" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="1062" y="456" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#111" text-anchor="start">IAM roles</text>
+<line x1="1350" y1="72" x2="1350" y2="146" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="1360" y="115" font-family="Inter, DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#111" text-anchor="start">push image, deploy through SSM</text>
+</svg>

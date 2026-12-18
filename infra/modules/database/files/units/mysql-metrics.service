@@ -1,0 +1,13 @@
+[Unit]
+Description=Publish MySQL replication lag and connections to CloudWatch
+After=mysql.service network-online.target
+
+[Service]
+Type=oneshot
+User=dbmonitor
+Group=dbmonitor
+Environment=HOME=/var/lib/dbmonitor
+ExecStart=/usr/local/sbin/mysql-metrics
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=full

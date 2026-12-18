@@ -1,0 +1,11 @@
+title = "thesis-topics platform"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Example values for local development and unit test fixtures, not real secrets"
+paths = [
+  '''(^|/)\.env\.example$''',
+  '''(^|/)tests/[^/]+\.py$''',
+]

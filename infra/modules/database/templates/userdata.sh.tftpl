@@ -1,0 +1,17 @@
+#!/bin/bash
+set -euo pipefail
+mkdir -p /etc/platform /opt/platform /usr/local/sbin
+cat >/etc/platform/platform.env <<'PLATFORM_ENV'
+%{ for key, value in env ~}
+${key}=${value}
+%{ endfor ~}
+PLATFORM_ENV
+chmod 0644 /etc/platform/platform.env
+%{ for path, file in files ~}
+mkdir -p "$(dirname '${path}')"
+cat >'${path}' <<'PLATFORM_FILE'
+${file.content}
+PLATFORM_FILE
+chmod ${file.mode} '${path}'
+%{ endfor ~}
+${bootstrap}

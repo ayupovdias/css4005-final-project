@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: thesis
+  labels:
+    app.kubernetes.io/name: thesis-topics
+data:
+  APP_NAME: "thesis-topics"
+  APP_OWNER: "Dias Aiupov (S23069825)"
+  APP_VERSION: "__IMAGE_TAG__"
+  GIT_SHA: "__IMAGE_TAG__"
+  DB_URL: "mysql+pymysql://app_rw:${DB_PASSWORD}@__DB_HOST__:3306/__DB_NAME__"
+  STORAGE_BACKEND: "s3"
+  BUCKET: "__BUCKET__"
+  STORAGE_PREFIX: "attachments/"
+  PRESIGN_EXPIRES: "__PRESIGN_EXPIRES__"
+  PASSWORD_MIN_LENGTH: "__PASSWORD_MIN_LENGTH__"
+  PASSWORD_REQUIRE_SYMBOL: "__PASSWORD_REQUIRE_SYMBOL__"
+  LOG_LEVEL: "INFO"
+  LOG_FORMAT: "json"
+  AWS_REGION: "__REGION__"
+  AWS_DEFAULT_REGION: "__REGION__"

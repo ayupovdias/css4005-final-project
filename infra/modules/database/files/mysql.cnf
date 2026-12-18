@@ -1,0 +1,17 @@
+[mysqld]
+bind-address = 0.0.0.0
+mysqlx = 0
+server-id = __SERVER_ID__
+log_bin = binlog
+binlog_format = ROW
+binlog_expire_logs_seconds = 604800
+gtid_mode = ON
+enforce_gtid_consistency = ON
+log_replica_updates = ON
+relay_log = relay-bin
+max_connections = 150
+innodb_buffer_pool_size = 256M
+performance_schema = OFF
+slow_query_log = ON
+slow_query_log_file = /var/log/mysql/mysql-slow.log
+long_query_time = 1

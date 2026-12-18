@@ -1,0 +1,5 @@
+misconfigurations:
+  - id: AVD-AWS-0104
+    statement: Private VMs need HTTPS and HTTP egress through the NAT to reach AWS APIs, ECR, registries and Ubuntu mirrors. Ports are limited to 80 and 443, and there is no inbound access.
+  - id: AWS-0104
+    statement: Same finding, new check ID format.

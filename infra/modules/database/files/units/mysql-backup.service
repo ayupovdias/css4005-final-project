@@ -1,0 +1,14 @@
+[Unit]
+Description=MySQL logical backup to S3
+After=mysql.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=dbbackup
+Group=dbbackup
+Environment=HOME=/var/lib/dbbackup
+ExecStart=/usr/local/sbin/mysql-backup
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=full

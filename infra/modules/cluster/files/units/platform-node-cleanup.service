@@ -1,0 +1,8 @@
+[Unit]
+Description=Delete k3s agent nodes that are gone
+After=k3s.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/platform-node-cleanup
