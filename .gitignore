@@ -22,3 +22,4 @@ crash.log
 *.key
 evidence/raw/
 REPORT.html
+evidence/

@@ -12,7 +12,7 @@ say "the object is stored in the bucket under attachments/"
 aws s3api list-objects-v2 --bucket "$bucket" --prefix "attachments/items/$id/" --query 'Contents[].[Key,Size,StorageClass]' --output table
 say "get a short-lived presigned URL"
 reply=$(curl -sk "$url/api/items/$id/attachment/url")
-echo "$reply" | jq .
+echo "$reply" | jq '.url |= (split("?")[0] + "?<signature hidden>")'
 link=$(echo "$reply" | jq -r .url)
 expires=$(echo "$reply" | jq -r .expires_in)
 curl -s -o /dev/null -w "download right now: HTTP %{http_code}\n" "$link"
